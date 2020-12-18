@@ -11,7 +11,9 @@ First remove **Pulseaudio** package, to avoid interference.
 You can get collect all the info you need from this commands:
 
 **aplay -l**
+
 **aplay -L**
+
 **amixer**
 
 (usually **alsa-utils** and **alsa-tools** packages)
