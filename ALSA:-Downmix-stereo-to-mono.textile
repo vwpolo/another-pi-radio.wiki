@@ -1,4 +1,4 @@
-I use a single speaker radio, so I downmixed stereo to mono.
+I use a single speaker radio, so I downmixed stereo to mono by software.
 
 This worked for me
 
