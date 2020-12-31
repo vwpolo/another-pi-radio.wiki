@@ -36,11 +36,10 @@ You can get collect all the info you need from this commands:
 
 A simple audio secction will be:
 
-*
-audio_output {
-   type          "alsa"
-   name          "USB PnP Sound Device"
-   mixer_control "Speaker"
-}
 
-*
+bq. audio_output {
+bq.    type          "alsa"
+bq.    name          "USB PnP Sound Device"
+bq.    mixer_control "Speaker"
+bq. }
+
