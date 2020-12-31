@@ -3,9 +3,7 @@ I use a single speaker radio, so I downmixed stereo to mono by software.
 This worked for me
 
 
-Source:
-
-[alsa.opensrc.org](https://alsa.opensrc.org/Asoundrc#Downmix_stereo_to_mono)
+Source: "alsa.opensrc.org":https://alsa.opensrc.org/Asoundrc
 
 
 The file */etc/asound.conf* allows you to create "virtual devices" that pre or post-process audio streams.
