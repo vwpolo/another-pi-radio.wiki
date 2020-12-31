@@ -32,3 +32,15 @@ You can get collect all the info you need from this commands:
 *amixer* output:
 
 !https://user-images.githubusercontent.com/20456028/103400062-05142e00-4b44-11eb-95b9-cc1a630d63c0.png!
+
+
+A simple audio secction will be:
+
+*
+audio_output {
+   type          "alsa"
+   name          "USB PnP Sound Device"
+   mixer_control "Speaker"
+}
+
+*
