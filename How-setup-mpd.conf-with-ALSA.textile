@@ -17,3 +17,6 @@ You can get collect all the info you need from this commands:
 **amixer**
 
 (usually **alsa-utils** and/or **alsa-tools** packages)
+
+
+*alsamixer* output:
