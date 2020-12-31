@@ -22,3 +22,13 @@ You can get collect all the info you need from this commands:
 *alsamixer* output:
 
 !https://user-images.githubusercontent.com/20456028/103399780-e95c5800-4b42-11eb-8883-2191e98003df.png!
+
+
+*aplay -l * output:
+
+!https://user-images.githubusercontent.com/20456028/103400068-09d8e200-4b44-11eb-9de5-79675bc1e02f.png!
+
+
+*amixer* output:
+
+!https://user-images.githubusercontent.com/20456028/103400062-05142e00-4b44-11eb-95b9-cc1a630d63c0.png!
